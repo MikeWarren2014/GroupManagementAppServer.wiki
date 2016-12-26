@@ -3,9 +3,9 @@ Welcome to the GroupManagementAppServer wiki!
 Current prototype of this project can be accessed at https://mikewarren.me/YALApp/test.html
 
 **Table of contents**
-* [How this got started](#markdown-header-how-this-got-started)
-* [Technologies used](#markdown-header-technologies-used)
-* [High-level requirements](#markdown-header-high-level-requirements)
+* [How this got started](#how-this-got-started)
+* [Technologies used](#technologies-used)
+
 
 ### How this got started
 
@@ -24,6 +24,3 @@ This project uses the following technologies:
 * **Certificate** - StartCom
 * **Server-side language** - Node.js
 
-### High-level requirements
-
-High-level requirements for this project can be accessed [here](../blob/master/home/ec2-user/GroupManagementAppServer/documentation/requirements(high_level).docx). The link should take you to a Microsoft Word document with the requirements.
