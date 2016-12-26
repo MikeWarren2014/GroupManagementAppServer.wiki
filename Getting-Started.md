@@ -8,6 +8,6 @@
 2. Click on blue bar labelled "Login" to select a sample profile.
 3. Log in.
 
-## Installation instructions
+### Installation instructions
 
 I don't know what to say here, except downloading this project directly from the page, and advising you go to nodejs.org to download node.js . 
