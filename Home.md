@@ -13,7 +13,7 @@ This project started yesteryear, when I was in charge of a group on campus. I wa
 
 During the finals week, I got the chance to realize my vision for a new group/inventory management system. In my client-side web development class, I made this my final project (and of course, making up an entity and data to use for it). I kinda had late start on it, as I was busy thinking of how I would go about implementing this, as well as fabricating scenario for which to do this and all the requirements of that class project, but I, within the week I had, got a good portion of the client-side part of it up. 
 
-Afterwards, I would, slowly but surely, go on to work more on it, with the knowledge from the courses I took (including software engineering). 
+Afterwards, I would, slowly but surely, go on to work more on it, with the knowledge from the courses I took (including software engineering), all by myself, from scratch (by that, I mean that the only starting spot was what I just did last semester).
 
 ### Technologies used
 
