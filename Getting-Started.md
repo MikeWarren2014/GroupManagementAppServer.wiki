@@ -1,6 +1,9 @@
 # Getting started
 * [Using protoype](#using-prototype)
-* [Installation instructions](#installation-instructions)
+* [Working on code](#working-on-code)
+ * [Installation instructions](#installation-instructions)
+ * [Front-end code](#front-end-code)
+ * [Back-end code](#back-end-code)
 
 ### Using prototype
 
@@ -8,6 +11,18 @@
 2. Click on blue bar labelled "Login" to select a sample profile.
 3. Log in.
 
-### Installation instructions
+### Working on code
+
+Comes in multiple parts: the installation instructions and the different layers of code. These are discussed below. When discussing the directories these are in, I shall use ~ to symbolize project root directory.
+
+##### Installation instructions
 
 I don't know what to say here, except downloading this project directly from the page, and advising you go to nodejs.org to download node.js . 
+
+##### Front-end code
+
+This can be accessed at ```~/var/www/html/YALApp```. JavaScript dependencies that are third-party libraries are one directory up from that. 
+
+##### Back-end code
+
+This is written in JavaScript, and can be accessed at ```~/home/ec2-user/GroupManagementAppServer```. Main file is `appServer.js`, and if you are intending to use SSL/TLS, you will have to spell out the pathnames of `privateKey`, `certificate`, and/or `intermediate`. The application uses port number `8080`, and `8443` for https. 
