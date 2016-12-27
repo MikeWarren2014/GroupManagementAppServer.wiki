@@ -1,0 +1,3 @@
+There is a lot that still needs to be done. After all, this prototype is mostly client-side, with a little bit of login logic and template logic. This means that most, if not all, of the action happens on the client side (i.e. very little is actually saved to the server.)
+
+This section will dissolve into the project issues. For now, here is my [immediate TODO list](../blob/master/home/ec2-user/GroupManagementAppServer/documentation/todoList.txt) and my [long term TODO list](../blob/master/home/ec2-user/GroupManagementAppServer/documentation/longTermTODOList.txt). They are by no means exhaustive.
