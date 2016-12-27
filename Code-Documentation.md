@@ -6,7 +6,7 @@ Last but not least, there is going to be some crossover between this page and th
 * [Server-side code](#server-side-code)
  * [JavaScript](#javascript)
  * [BASH](#bash)
-# [Database code](#database-code)
+* [Database code](#database-code)
 
 ### Client-side code
 
