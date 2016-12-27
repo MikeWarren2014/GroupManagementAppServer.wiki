@@ -18,7 +18,7 @@ Comes in multiple parts: the installation instructions and the different layers 
 
 ##### Installation instructions
 
-I don't know what to say here, except downloading this project directly from the page, and advising you go to nodejs.org to download node.js . 
+This project is written in node.js and has a `package.json` file at ```~/home/ec2-user/GroupManagementAppServer```. You should be able to ```npm link``` the dependencies the project needs. The database connection is to a MySQL database, so I would recommend a MySQL database management system (I personally use phpMyAdmin) unless you plan on changing that to another (say, MongoDB to keep in the node.js spirit of things).
 
 ##### Front-end code
 
