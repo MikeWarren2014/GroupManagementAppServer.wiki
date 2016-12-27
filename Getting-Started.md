@@ -4,6 +4,7 @@
  * [Installation instructions](#installation-instructions)
  * [Front-end code](#front-end-code)
  * [Back-end code](#back-end-code)
+ * [Database code](#database-code)
 
 ### Using prototype
 
@@ -26,3 +27,7 @@ This can be accessed at ```~/var/www/html/YALApp```. JavaScript dependencies tha
 ##### Back-end code
 
 This is written in JavaScript, and can be accessed at ```~/home/ec2-user/GroupManagementAppServer```. Main file is `appServer.js`, and if you are intending to use SSL/TLS, you will have to spell out the pathnames of `privateKey`, `certificate`, and/or `intermediate`. The application uses port number `8080`, and `8443` for https. 
+
+##### Database code
+
+I don't have anything connected to the database yet, and thus had no real need to include the script here, but when I do, it will probably be in either ```~``` or ```~/home/ec2-user/GroupManagementAppServer/data```.
