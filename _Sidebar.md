@@ -4,3 +4,6 @@
  + BASH
 + Client-side
 + Database
+
+##### Diagrams
++ GUI transition diagram
