@@ -1,6 +1,6 @@
-Given that this project is a website, which consists of front-end, back-end (JavaScript and BASH), and database code, I am making the code documentation into separate pages that can be accessed on the side panel.
+Given that this project is a website, which consists of front-end, back-end (JavaScript and BASH), and database code, I am making the code documentation into separate pages that can be accessed on the sidebar.
 
-There will be some crossover between those pages and the Diagrams pages (for stuff like dependency graphs and UML diagrams). When that happens, the content from that other page will be linked. 
+There will be some crossover between those pages and the Diagrams pages (for stuff like dependency graphs and UML diagrams). When that happens, the content from that other page will be linked. Both sets of pages can be found on the sidebar.
 
 * [Client-side code](#client-side-code)
 * [Server-side code](#server-side-code)
