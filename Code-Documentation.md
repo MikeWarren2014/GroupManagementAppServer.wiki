@@ -1,6 +1,6 @@
-Given that this project is a website, which consists of front-end, back-end (JavaScript and BASH), and database code, I have no idea about the best way to go about writing this. However, given those three layers (or four, if you split back-end up into the JavaScript code and BASH code), it seems the most obvious way is to have a section of this page for each layer. That's going to make for one really long page, especially given that my client-side code alone is about 1600 lines in length.
+Given that this project is a website, which consists of front-end, back-end (JavaScript and BASH), and database code, I am making the code documentation into separate pages that can be accessed on the side panel.
 
-Last but not least, there is going to be some crossover between this page and the Diagrams page (for stuff like dependency graphs and UML diagrams). When that happens, the content from that other page will be linked. 
+There will be some crossover between those pages and the Diagrams pages (for stuff like dependency graphs and UML diagrams). When that happens, the content from that other page will be linked. 
 
 * [Client-side code](#client-side-code)
 * [Server-side code](#server-side-code)
