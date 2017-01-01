@@ -14,7 +14,7 @@
 
 ### Working on code
 
-Comes in multiple parts: the installation instructions and the different layers of code. These are discussed below. When discussing the directories these are in, I shall use ~ to symbolize project root directory.
+Comes in multiple parts: the installation instructions and the different layers of code. These are discussed below. Also, the documentation to the code can be accessed on the sidebar. When discussing the directories these are in, I shall use ~ to symbolize project root directory.
 
 ##### Installation instructions
 
